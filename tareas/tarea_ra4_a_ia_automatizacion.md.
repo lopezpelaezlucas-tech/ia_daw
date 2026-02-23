@@ -1,0 +1,55 @@
+1) Describe el proceso “ANTES” (sin IA)
+¿Quién lo hace? (rol/equipo)
+Lucas(Desarrollador)
+¿Qué pasos tiene? (5–7 pasos)
+inicio (definición de objetivos), planificación, ejecución (desarrollo), control (pruebas) y cierre
+¿Cuánto tarda? (estimación)
+3/4 semanas
+¿Qué errores o cuellos de botella hay?
+La transmision de informacion y pruebas en distintos departamentos
+ 
+2) Propón la automatización con IA (DESPUÉS)
+¿Qué parte automatiza la IA? (clasificación, predicción, extracción, generación, etc.)
+A la hora de repasar el codigo en busca de mejoras de procesos o errores
+ propios seria mucho mas rapido el revisarlo ya que seria practicamente 
+inmediato 
+
+¿Qué queda para humanos? (validación, excepciones, decisiones críticas)
+La validacion en base a la idea inicial y decisiones en el programa
+
+¿Qué datos necesitaría la IA? (sin datos sensibles; menciona tipos: logs, texto, imágenes…)
+necesitaria la informacion necesaria para la que la necesites, es decir, 
+si quieres una revision o una idea a la hora de desrrollar le tendrias que
+ indicar esta
+
+3) Explica la OPTIMIZACIÓN (mejora medible)
+Define 3 métricas y estima la mejora (aunque sea aproximada, debe ser coherente).
+
+Tiempo: a la hora de revisar el codigo si es uno execisamente largo o con varias clases en vez de tener que ir clase por calse mas el main seria copiar el cogido y decirle que lo revise lo que podria ahorrar dias o semanas de revisiones
+Costes: si la IA reduce el tiempo de desarrollo tambien reducuria los costes de personal/tiempo
+Eficacia: la ia seria mas eficaz ya que lo que le indiques que haga lo haria en minutos lo que tardaria horas o dias en hacer un desarrollador 
+
+
+4) Riesgos y mitigación (obligatorio)
+
+Riesgo 1: Sesgo en los datos (Bias)
+
+Descripción:
+Si los datos utilizados para entrenar el modelo no son representativos o contienen sesgos históricos, la IA puede generar decisiones injustas o inexactas.
+
+Mitigación:
+
+Aplicar procesos de auditoría y limpieza de datos.
+Utilizar técnicas de detección y corrección de sesgos.
+Incluir diversidad en los conjuntos de datos y en el equipo que desarrolla el modelo.
+
+Riesgo 2: Falta de explicabilidad del modelo
+
+Descripción:
+Modelos complejos (como redes neuronales profundas) pueden comportarse como “cajas negras”, dificultando entender por qué toman ciertas decisiones.
+
+Mitigación:
+Implementar técnicas de IA explicable (XAI), como LIME o SHAP.
+Documentar claramente el diseño, entrenamiento y validación del modelo.
+Preferir modelos más simples cuando el contexto regulatorio o del negocio lo requiera.
+
